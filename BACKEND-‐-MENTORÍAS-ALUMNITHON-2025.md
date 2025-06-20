@@ -37,15 +37,30 @@ Haz clic en "Generate" y descomprime el proyecto en una carpeta local.
 <img width="397" alt="image" src="https://github.com/user-attachments/assets/f69e3896-ac10-4ebe-84af-22cb4b347092" />
 
 
-GEneramos ....  Descargamos ....
+Generamos ....  Descargamos ....
 
 _**Importar proyecto en VS Code**_
 
 
 Instala las extensiones:
 
-Java Extension Pack
-Spring Boot Extension Pack
-Abre la carpeta del proyecto
-.....
-Espera que VS Code descargue dependencias ([Gradle - Groovy](https://start.spring.io/).
+* Java Extension Pack
+* Spring Boot Extension Pack
+* Abre la carpeta del proyecto
+* .....
+* Espera que VS Code descargue dependencias ([Gradle - Groovy](https://start.spring.io/)).
+
+
+_**Configurar conexión a Base de Datos**_
+
+En el archivo src/main/resources/application.properties
+
+<img width="578" alt="image" src="https://github.com/user-attachments/assets/8eced9b5-5995-4021-88b9-b7d9524e06ae" />
+
+
+
+**_Crear una entidad y un CRUD básico_**
+
+src/main/java/com/onebe/backend/model/Cliente.java
+
+
