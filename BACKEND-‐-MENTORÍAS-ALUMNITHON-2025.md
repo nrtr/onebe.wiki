@@ -58,9 +58,40 @@ En el archivo src/main/resources/application.properties
 <img width="578" alt="image" src="https://github.com/user-attachments/assets/8eced9b5-5995-4021-88b9-b7d9524e06ae" />
 
 
+.
+
+
+
+
+Las clases como en este caso _Usuario_ pertenece al paquete com.onebe.backend.model, que agrupa las clases del modelo las que representan los datos o entidades de la base de datos).
+
 
 **_Crear una entidad y un CRUD básico_**
 
 src/main/java/com/onebe/backend/model/Cliente.java
+
+Clase representa a la tabla USU_USUARIO en la base de datos. Cada atributo es una columna, y las anotaciones JPA permiten a Java (a través de frameworks como Hibernate o Spring Data JPA) interactuar fácilmente con los registros de esa tabla como si fueran objetos Java.
+
+
+Atributos y Anotaciones
+Cada atributo se corresponde con una columna de la tabla, y está mapeado con anotaciones como:
+
+_@Id:  la llave primaria._
+
+_@GeneratedValue(strategy = GenerationType.IDENTITY): el ID se genera automáticamente en la base de datos con un autoincremento)._
+
+_@Column(name = "USU_NOMBRE1", length = 100): especifica el nombre de la columna en la tabla y la longitud máxima._
+
+
+**_Getters y Setters_**
+
+Permiten acceder o modificar los atributos. 
+
+public String getNombre1() { return nombre1; }
+
+.
+
+public void setNombre1(String nombre1) { this.nombre1 = nombre1; }
+
 
 
