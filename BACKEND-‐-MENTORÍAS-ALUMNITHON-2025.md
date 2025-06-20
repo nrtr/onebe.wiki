@@ -66,6 +66,7 @@ Estructura de archivo de configuración Gradle
 
 
 
+.
 
 `plugins {`
 	`id 'java'`
