@@ -95,3 +95,22 @@ public void setNombre1(String nombre1) { this.nombre1 = nombre1; }
 
 
 
+**_Crear el DTO con validaciones_**
+
+Endpoint GET y POST con validación en Spring Boot
+
+Clase anotada con @RestController
+
+
+Usar @NotBlank, @NotNull, @Size, @Email según el campo.
+
+Validación en campos como usuFechaReg o usuFechaMod porque normalmente son generados por el sistema.
+
+usuClave requiere especial atención en producción (encriptación, seguridad), pero aquí solo validamos tamaño.
+
+
+
+
+
+
+
